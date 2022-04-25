@@ -4,9 +4,9 @@
   "description": "Phantom Project",
   "main": "index.js",
   "scripts": {
-    "start": "webpack --mode development",
-    "build": "webpack --mode production",
-    "dev": "webpack-dev-server --mode development --open",
+    "start": "node init && webpack --mode development",
+    "build": "node init && webpack --mode production",
+    "dev": "node init && webpack-dev-server --mode development --open",
     "prepare": "husky install"
   },
   "repository": {
